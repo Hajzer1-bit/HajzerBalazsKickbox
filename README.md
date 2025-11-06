@@ -1,1 +1,2 @@
 # HajzerBalazsKickbox
+print("hello world")
